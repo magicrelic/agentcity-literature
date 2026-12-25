@@ -569,6 +569,10 @@
               "type": "object",
               "additionalProperties": false,
               "properties": {
+                "featured": {
+                  "type": "boolean",
+                  "description": "文献库的重点阅读标记。省略时不标记，不作为作者关键词或研究方向。"
+                },
                 "topics": {
                   "type": "array",
                   "items": {

@@ -84,7 +84,7 @@ export function catalogView(source) {
     };
     view.termSearchText=normalize([view.title,paper.titleZh,view.question,...view.keywordAliases,
       ...view.topicTerms.flatMap(topic=>[topic.label,topic.labelEn]),...view.objectLabels,...view.evidenceLabels,view.documentTypeLabel].join(' '));
-    view.searchText=normalize([view.termSearchText,view.authors,view.citationKey,
+    view.searchText=normalize([view.termSearchText,view.authors,view.citationKey,classification.featured?'重点 featured':'',
       ...paper.authors.items.flatMap(a=>[a.given,a.family,a.literal]),view.journal,view.journalShort,view.year,
       view.venueGroupLabel,paper.identifiers.doi,paper.identifiers.arxiv].join(' '));
     return view;
@@ -104,7 +104,8 @@ export function filterPapers(papers, filters = {}, searchAliases = new Map()) {
   const matches=(key,items)=>!selected[key].length || selected[key].some(value=>items.includes(value));
   return papers.filter(p => {
     const c=p.classification;
-    return matches('topic',c.topics) && matches('keyword',p.keywordAliases) && matches('journal',[p.journal])
+    return (!filters.featured || c.featured===true)
+      && matches('topic',c.topics) && matches('keyword',p.keywordAliases) && matches('journal',[p.journal])
       && matches('venue',[c.venueGroup]) && (filters.yearFrom===undefined || Number(p.year)>=filters.yearFrom)
       && (filters.yearTo===undefined || Number(p.year)<=filters.yearTo) && matches('object',c.objects)
       && matches('evidence',c.evidenceTypes) && matches('type',[c.documentType])

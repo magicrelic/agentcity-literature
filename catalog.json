@@ -791,8 +791,22 @@
       "links": {
         "original": "https://doi.org/10.1126/sciadv.aea6091",
         "arxiv": "https://arxiv.org/abs/2409.02822",
-        "data": [],
-        "code": [],
+        "data": [
+          {
+            "label": "Zenodo data",
+            "url": "https://doi.org/10.5281/zenodo.17911594"
+          }
+        ],
+        "code": [
+          {
+            "label": "Zenodo code",
+            "url": "https://doi.org/10.5281/zenodo.17911594"
+          },
+          {
+            "label": "GitHub",
+            "url": "https://github.com/giordano-demarzo/LLMs-Opinion-Dynamics"
+          }
+        ],
         "supplement": [
           {
             "label": "sciadv.aea6091_sm.pdf",
@@ -871,6 +885,16 @@
           "fields": [
             "links.supplement"
           ]
+        },
+        {
+          "id": "resources-published",
+          "provider": "Science Advances, Data and materials availability",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13475478.1/PMC13475478.1.pdf",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.code",
+            "links.data"
+          ]
         }
       ],
       "classification": {
@@ -885,7 +909,8 @@
           "simulation"
         ],
         "documentType": "research",
-        "venueGroup": "leading-journal"
+        "venueGroup": "leading-journal",
+        "featured": true
       }
     },
     "p-9c9f411fd6a301": {
@@ -1085,6 +1110,202 @@
         ],
         "documentType": "research",
         "venueGroup": "leading-journal"
+      }
+    },
+    "p-flint2026group": {
+      "citationKey": "flint2026group",
+      "title": "Group size effects and collective misalignment in LLM multi-agent systems",
+      "titleZh": null,
+      "authors": {
+        "items": [
+          {
+            "family": "Flint",
+            "given": "Ariel",
+            "literal": null,
+            "orcid": "https://orcid.org/0009-0004-4356-5949",
+            "affiliations": [
+              "Department of Mathematics, City St George’s, University of London"
+            ]
+          },
+          {
+            "family": "Aiello",
+            "given": "Luca Maria",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0002-0654-2527",
+            "affiliations": [
+              "Data Science Section, IT University of Copenhagen",
+              "Networks and Graphs Collaboratory, Pioneer Centre for AI"
+            ]
+          },
+          {
+            "family": "Pastor-Satorras",
+            "given": "Romualdo",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0002-4051-6007",
+            "affiliations": [
+              "Departament de Física, Universitat Politècnica de Catalunya"
+            ]
+          },
+          {
+            "family": "Baronchelli",
+            "given": "Andrea",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0002-0255-0829",
+            "affiliations": [
+              "Department of Mathematics, City St George’s, University of London"
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "publication": {
+        "venue": "Proceedings of the National Academy of Sciences",
+        "kind": "journal-article",
+        "year": 2026,
+        "publisher": "National Academy of Sciences",
+        "volume": "123",
+        "issue": "34",
+        "pages": null,
+        "articleNumber": "e2531697123",
+        "publishedOnline": "2026-08-18",
+        "publishedPrint": "2026-08-25",
+        "posted": "2025-10-25",
+        "issn": [
+          "0027-8424",
+          "1091-6490"
+        ],
+        "isbn": [],
+        "venueShort": "PNAS"
+      },
+      "identifiers": {
+        "doi": "10.1073/pnas.2531697123",
+        "arxiv": "2510.22422",
+        "arxivVersion": 1
+      },
+      "research": {
+        "question": "大语言模型智能体在协调博弈中如何放大、诱发或逆转选择偏好，群体规模又如何改变最终达成的共识？",
+        "keywords": [
+          "size effects",
+          "multi-agent systems",
+          "large language models",
+          "collective misalignment",
+          "social coordination"
+        ]
+      },
+      "links": {
+        "original": "https://doi.org/10.1073/pnas.2531697123",
+        "arxiv": "https://arxiv.org/abs/2510.22422v1",
+        "data": [
+          {
+            "label": "Data",
+            "url": "https://github.com/Ariel-Flint-Ashery/LLM-group-size"
+          }
+        ],
+        "code": [
+          {
+            "label": "Code",
+            "url": "https://github.com/Ariel-Flint-Ashery/LLM-group-size"
+          }
+        ],
+        "supplement": [
+          {
+            "label": "SI Appendix",
+            "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13505991.1/pnas.2531697123.sapp.pdf"
+          }
+        ]
+      },
+      "access": {
+        "original": "open",
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "appliesTo": "vor",
+            "startDate": "2026-08-18"
+          }
+        ],
+        "sourceIds": [
+          "article"
+        ]
+      },
+      "reading": "论文解读/flint2026group.md",
+      "provenance": [
+        {
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1073/pnas.2531697123",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "title",
+            "authors",
+            "publication.venue",
+            "publication.publisher",
+            "publication.year",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
+            "links.original",
+            "access.licenses"
+          ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13505991.1/PMC13505991.1.pdf",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question",
+            "research.keywords",
+            "access.original"
+          ]
+        },
+        {
+          "id": "arxiv-version",
+          "provider": "arXiv submission history",
+          "url": "https://arxiv.org/abs/2510.22422v1",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "identifiers.arxiv",
+            "identifiers.arxivVersion",
+            "publication.posted",
+            "links.arxiv"
+          ]
+        },
+        {
+          "id": "supplements",
+          "provider": "Supplementary material",
+          "url": "https://doi.org/10.1073/pnas.2531697123",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.supplement"
+          ]
+        },
+        {
+          "id": "resources",
+          "provider": "Code repository",
+          "url": "https://github.com/Ariel-Flint-Ashery/LLM-group-size",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.code",
+            "links.data"
+          ]
+        }
+      ],
+      "classification": {
+        "topics": [
+          "collective",
+          "agents"
+        ],
+        "objects": [
+          "ai"
+        ],
+        "evidenceTypes": [
+          "theory",
+          "simulation",
+          "experiment"
+        ],
+        "documentType": "research",
+        "venueGroup": "leading-journal",
+        "featured": true
       }
     },
     "p-7bd4a45819781b": {
@@ -1998,7 +2219,7 @@
     },
     "p-5cc41cdf26eaf1": {
       "citationKey": "johnson2026increasing",
-      "title": "Increasing intelligence in AI agents can worsen collective outcomes",
+      "title": "Adding capabilities to AI-agent populations can worsen collective outcomes",
       "titleZh": null,
       "authors": {
         "items": [
@@ -2006,100 +2227,177 @@
             "family": "Johnson",
             "given": "Neil F.",
             "literal": null,
-            "orcid": null,
-            "affiliations": []
+            "orcid": "https://orcid.org/0000-0002-3224-3213",
+            "affiliations": [
+              "Dynamic Online Networks Laboratory, The George Washington University , Washington, DC 20052, USA"
+            ]
           }
         ],
         "complete": true
       },
       "publication": {
-        "venue": "arXiv",
-        "kind": "preprint",
+        "venue": "Journal of the Royal Society Interface",
+        "kind": "journal-article",
         "year": 2026,
-        "publisher": null,
-        "volume": null,
-        "issue": null,
+        "publisher": "The Royal Society",
+        "volume": "23",
+        "issue": "244",
         "pages": null,
-        "articleNumber": null,
-        "publishedOnline": null,
-        "publishedPrint": null,
+        "articleNumber": "20260375",
+        "publishedOnline": "2026-11-11",
+        "publishedPrint": "2026-11-04",
         "posted": "2026-03-12",
-        "issn": [],
+        "issn": [
+          "1742-5662"
+        ],
         "isbn": [],
-        "venueShort": "arXiv"
+        "venueShort": "J. R. Soc. Interface"
       },
       "identifiers": {
-        "doi": null,
+        "doi": "10.1098/rsif.2026.0375",
         "arxiv": "2603.12129",
-        "arxivVersion": null
+        "arxivVersion": 1
       },
       "research": {
-        "question": "资源容量如何改变智能体适应和异质性对个体收益及群体超载的作用？",
+        "question": "共享资源的容量如何改变模型多样性、个体适应和群体归属对超载风险与个人收益的影响？",
         "keywords": [
-          "LLM智能体",
-          "资源竞争",
-          "集体表现"
+          "adaptation",
+          "agent AI",
+          "collective behaviour",
+          "resource allocation"
         ]
       },
       "links": {
-        "original": "https://arxiv.org/abs/2603.12129",
-        "arxiv": null,
-        "data": [],
-        "code": [],
-        "supplement": []
+        "original": "https://doi.org/10.1098/rsif.2026.0375",
+        "arxiv": "https://arxiv.org/abs/2603.12129v1",
+        "data": [
+          {
+            "label": "Data",
+            "url": "https://zenodo.org/records/21258715"
+          }
+        ],
+        "code": [
+          {
+            "label": "Code",
+            "url": "https://zenodo.org/records/21258715"
+          }
+        ],
+        "supplement": [
+          {
+            "label": "Supplementary Material",
+            "url": "https://doi.org/10.6084/m9.figshare.33425190.v1"
+          }
+        ]
       },
       "access": {
         "original": "open",
-        "licenses": [],
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "appliesTo": "vor",
+            "startDate": "2026-11-11"
+          }
+        ],
         "sourceIds": [
-          "catalog"
+          "crossref"
         ]
       },
       "reading": "论文解读/johnson2026increasing.md",
       "provenance": [
         {
-          "id": "catalog",
-          "provider": "Curated literature catalog",
-          "url": "https://arxiv.org/abs/2603.12129",
-          "retrievedOn": null,
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1098/rsif.2026.0375",
+          "retrievedOn": "2026-12-25",
           "fields": [
-            "citationKey",
             "title",
             "authors",
             "publication.venue",
-            "publication.kind",
+            "publication.publisher",
             "publication.year",
-            "identifiers",
-            "research.question",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
             "links.original",
-            "links.arxiv",
-            "reading",
+            "access.licenses",
             "access.original"
           ]
         },
         {
-          "id": "arxiv",
-          "provider": "arXiv",
-          "url": "https://export.arxiv.org/api/query?id_list=2603.12129",
-          "retrievedOn": "2026-10-10",
+          "id": "article",
+          "provider": "Author preprint v1",
+          "url": "https://arxiv.org/pdf/2603.12129",
+          "retrievedOn": "2026-12-25",
           "fields": [
-            "authors",
-            "publication.posted"
+            "research.question"
+          ]
+        },
+        {
+          "id": "arxiv-version",
+          "provider": "arXiv submission history",
+          "url": "https://arxiv.org/abs/2603.12129v1",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "identifiers.arxiv",
+            "identifiers.arxivVersion",
+            "publication.posted",
+            "links.arxiv"
+          ]
+        },
+        {
+          "id": "supplements",
+          "provider": "Supplementary material",
+          "url": "https://doi.org/10.6084/m9.figshare.33425190.v1",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.supplement"
+          ]
+        },
+        {
+          "id": "resources",
+          "provider": "Code repository",
+          "url": "https://zenodo.org/records/21258715",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.code",
+            "links.data"
+          ]
+        },
+        {
+          "id": "pubmed",
+          "provider": "PubMed, keywords",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43008938/",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.keywords"
+          ]
+        },
+        {
+          "id": "versions",
+          "provider": "OpenAlex, published and arXiv locations",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1098/rsif.2026.0375",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "identifiers.doi",
+            "identifiers.arxiv"
           ]
         }
       ],
       "classification": {
         "topics": [
-          "games"
+          "games",
+          "collective"
         ],
         "objects": [
           "ai"
         ],
         "evidenceTypes": [
+          "theory",
           "simulation"
         ],
         "documentType": "research",
-        "venueGroup": null
+        "venueGroup": "other-journal",
+        "featured": true
       }
     },
     "p-88357203f43dff": {
@@ -39185,6 +39483,156 @@
         "venueGroup": "other-journal"
       }
     },
+    "p-fischer2020how": {
+      "citationKey": "fischer2020how",
+      "title": "How cognitive and environmental constraints influence the reliability of simulated animats in groups",
+      "titleZh": null,
+      "authors": {
+        "items": [
+          {
+            "family": "Fischer",
+            "given": "Dominik",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0002-4801-7595",
+            "affiliations": []
+          },
+          {
+            "family": "Mostaghim",
+            "given": "Sanaz",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0002-9917-5227",
+            "affiliations": []
+          },
+          {
+            "family": "Albantakis",
+            "given": "Larissa",
+            "literal": null,
+            "orcid": null,
+            "affiliations": []
+          }
+        ],
+        "complete": true
+      },
+      "publication": {
+        "venue": "PLOS ONE",
+        "kind": "journal-article",
+        "year": 2020,
+        "publisher": "Public Library of Science (PLoS)",
+        "volume": "15",
+        "issue": "2",
+        "pages": null,
+        "articleNumber": "e0228879",
+        "publishedOnline": "2020-02-07",
+        "publishedPrint": null,
+        "posted": null,
+        "issn": [
+          "1932-6203"
+        ],
+        "isbn": [],
+        "venueShort": "PLOS ONE"
+      },
+      "identifiers": {
+        "doi": "10.1371/journal.pone.0228879",
+        "arxiv": null,
+        "arxivVersion": null
+      },
+      "research": {
+        "question": "群体规模或房间布局改变后，模拟智能体的感知与记忆如何影响其穿门得分和避开同伴的能力？",
+        "keywords": []
+      },
+      "links": {
+        "original": "https://doi.org/10.1371/journal.pone.0228879",
+        "arxiv": null,
+        "data": [],
+        "code": [],
+        "supplement": [
+          {
+            "label": "S1 Fig. Brain wiring diagram",
+            "url": "https://doi.org/10.1371/journal.pone.0228879.s001"
+          },
+          {
+            "label": "S1 Table. MABE parameters",
+            "url": "https://doi.org/10.1371/journal.pone.0228879.s002"
+          },
+          {
+            "label": "S1 Text. Statistical analysis",
+            "url": "https://doi.org/10.1371/journal.pone.0228879.s003"
+          },
+          {
+            "label": "S2 Text. Parameter sampling",
+            "url": "https://doi.org/10.1371/journal.pone.0228879.s004"
+          }
+        ]
+      },
+      "access": {
+        "original": "open",
+        "licenses": [
+          {
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "appliesTo": "vor",
+            "startDate": "2020-02-07"
+          }
+        ],
+        "sourceIds": [
+          "article"
+        ]
+      },
+      "reading": "论文解读/fischer2020how.md",
+      "provenance": [
+        {
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1371/journal.pone.0228879",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "title",
+            "authors",
+            "publication.venue",
+            "publication.publisher",
+            "publication.year",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
+            "links.original",
+            "access.licenses"
+          ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0228879&type=printable",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question",
+            "access.original"
+          ]
+        },
+        {
+          "id": "supplements",
+          "provider": "Supplementary material",
+          "url": "https://doi.org/10.1371/journal.pone.0228879",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.supplement"
+          ]
+        }
+      ],
+      "classification": {
+        "topics": [
+          "agents",
+          "collective"
+        ],
+        "objects": [
+          "ai"
+        ],
+        "evidenceTypes": [
+          "simulation"
+        ],
+        "documentType": "research",
+        "venueGroup": "other-journal",
+        "featured": true
+      }
+    },
     "p-bf3c7852febdbf": {
       "citationKey": "heblich2020making",
       "title": "The Making of the Modern Metropolis: Evidence from London",
@@ -46032,6 +46480,137 @@
         "venueGroup": "nature-science"
       }
     },
+    "p-vicentepage2018dynamic": {
+      "citationKey": "vicentepage2018dynamic",
+      "title": "Dynamic choices are most accurate in small groups",
+      "titleZh": null,
+      "authors": {
+        "items": [
+          {
+            "family": "Vicente-Page",
+            "given": "Julián",
+            "literal": null,
+            "orcid": null,
+            "affiliations": []
+          },
+          {
+            "family": "Pérez-Escudero",
+            "given": "Alfonso",
+            "literal": null,
+            "orcid": null,
+            "affiliations": []
+          },
+          {
+            "family": "de Polavieja",
+            "given": "Gonzalo G.",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0001-5359-3426",
+            "affiliations": []
+          }
+        ],
+        "complete": true
+      },
+      "publication": {
+        "venue": "Theoretical Ecology",
+        "kind": "journal-article",
+        "year": 2018,
+        "publisher": "Springer Science and Business Media LLC",
+        "volume": "11",
+        "issue": "1",
+        "pages": "71-81",
+        "articleNumber": null,
+        "publishedOnline": "2017-10-30",
+        "publishedPrint": "2018-03",
+        "posted": null,
+        "issn": [
+          "1874-1738",
+          "1874-1746"
+        ],
+        "isbn": [],
+        "venueShort": "Theor. Ecol."
+      },
+      "identifiers": {
+        "doi": "10.1007/s12080-017-0349-9",
+        "arxiv": null,
+        "arxivVersion": null
+      },
+      "research": {
+        "question": "当个体可以根据同伴的选择反复改选时，群体规模和每个个体能观察到的同伴数如何影响平均正确率？",
+        "keywords": [
+          "Collective behavior",
+          "Collective decisions",
+          "Dynamic decisions"
+        ]
+      },
+      "links": {
+        "original": "https://doi.org/10.1007/s12080-017-0349-9",
+        "arxiv": null,
+        "data": [],
+        "code": [],
+        "supplement": []
+      },
+      "access": {
+        "original": "open",
+        "licenses": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0",
+            "appliesTo": "tdm",
+            "startDate": "2017-10-30"
+          }
+        ],
+        "sourceIds": [
+          "article"
+        ]
+      },
+      "reading": "论文解读/vicentepage2018dynamic.md",
+      "provenance": [
+        {
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1007/s12080-017-0349-9",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "title",
+            "authors",
+            "publication.venue",
+            "publication.publisher",
+            "publication.year",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
+            "links.original",
+            "access.licenses"
+          ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://dspace.mit.edu/server/api/core/bitstreams/25c7c407-800e-47db-b0ef-5297e12b7276/content",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question",
+            "research.keywords",
+            "access.original"
+          ]
+        }
+      ],
+      "classification": {
+        "topics": [
+          "collective",
+          "cognition"
+        ],
+        "objects": [
+          "animal"
+        ],
+        "evidenceTypes": [
+          "theory",
+          "simulation"
+        ],
+        "documentType": "research",
+        "venueGroup": "other-journal",
+        "featured": true
+      }
+    },
     "p-e94d46241291f2": {
       "citationKey": "xu2018planning",
       "title": "Planning for electric vehicle needs by coupling charging profiles with urban mobility",
@@ -47465,6 +48044,174 @@
         ],
         "documentType": "review",
         "venueGroup": "leading-journal"
+      }
+    },
+    "p-rupprecht2017collective": {
+      "citationKey": "rupprecht2017collective",
+      "title": "Collective motion of predictive swarms",
+      "titleZh": null,
+      "authors": {
+        "items": [
+          {
+            "family": "Rupprecht",
+            "given": "Nathaniel",
+            "literal": null,
+            "orcid": "https://orcid.org/0000-0001-5505-4346",
+            "affiliations": []
+          },
+          {
+            "family": "Vural",
+            "given": "Dervis Can",
+            "literal": null,
+            "orcid": null,
+            "affiliations": []
+          }
+        ],
+        "complete": true
+      },
+      "publication": {
+        "venue": "PLOS ONE",
+        "kind": "journal-article",
+        "year": 2017,
+        "publisher": "Public Library of Science (PLoS)",
+        "volume": "12",
+        "issue": "10",
+        "pages": null,
+        "articleNumber": "e0186785",
+        "publishedOnline": "2017-10-24",
+        "publishedPrint": null,
+        "posted": "2016-11-29",
+        "issn": [
+          "1932-6203"
+        ],
+        "isbn": [],
+        "venueShort": "PLOS ONE"
+      },
+      "identifiers": {
+        "doi": "10.1371/journal.pone.0186785",
+        "arxiv": "1611.09687",
+        "arxivVersion": 3
+      },
+      "research": {
+        "question": "在不断被消耗的资源场中，预测时长和预测者占比如何改变预测者相对于沿梯度移动者的资源获取效率？",
+        "keywords": []
+      },
+      "links": {
+        "original": "https://doi.org/10.1371/journal.pone.0186785",
+        "arxiv": "https://arxiv.org/abs/1611.09687v3",
+        "data": [],
+        "code": [
+          {
+            "label": "Code",
+            "url": "https://github.com/nrupprecht/Predict"
+          }
+        ],
+        "supplement": [
+          {
+            "label": "S1 Video. Mixed-noise",
+            "url": "https://doi.org/10.1371/journal.pone.0186785.s001"
+          },
+          {
+            "label": "S2 Video. Mixed-two-peaks",
+            "url": "https://doi.org/10.1371/journal.pone.0186785.s002"
+          },
+          {
+            "label": "S3 Video. Predictors-noise",
+            "url": "https://doi.org/10.1371/journal.pone.0186785.s003"
+          },
+          {
+            "label": "S4 Video. Predictors-two-peaks",
+            "url": "https://doi.org/10.1371/journal.pone.0186785.s004"
+          }
+        ]
+      },
+      "access": {
+        "original": "open",
+        "licenses": [
+          {
+            "url": "http://creativecommons.org/licenses/by/4.0/",
+            "appliesTo": "vor",
+            "startDate": "2017-10-24"
+          }
+        ],
+        "sourceIds": [
+          "article"
+        ]
+      },
+      "reading": "论文解读/rupprecht2017collective.md",
+      "provenance": [
+        {
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1371/journal.pone.0186785",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "title",
+            "authors",
+            "publication.venue",
+            "publication.publisher",
+            "publication.year",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
+            "links.original",
+            "access.licenses"
+          ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0186785&type=printable",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question",
+            "access.original"
+          ]
+        },
+        {
+          "id": "arxiv-version",
+          "provider": "arXiv submission history",
+          "url": "https://arxiv.org/abs/1611.09687v3",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "identifiers.arxiv",
+            "identifiers.arxivVersion",
+            "publication.posted",
+            "links.arxiv"
+          ]
+        },
+        {
+          "id": "supplements",
+          "provider": "Supplementary material",
+          "url": "https://doi.org/10.1371/journal.pone.0186785",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.supplement"
+          ]
+        },
+        {
+          "id": "resources",
+          "provider": "Code repository",
+          "url": "https://github.com/nrupprecht/Predict",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.code"
+          ]
+        }
+      ],
+      "classification": {
+        "topics": [
+          "collective"
+        ],
+        "objects": [
+          "ai"
+        ],
+        "evidenceTypes": [
+          "simulation"
+        ],
+        "documentType": "research",
+        "venueGroup": "other-journal",
+        "featured": true
       }
     },
     "p-schulman2017proximal": {
@@ -52431,6 +53178,151 @@
         ],
         "documentType": "review",
         "venueGroup": "other-journal"
+      }
+    },
+    "p-kao2014decision": {
+      "citationKey": "kao2014decision",
+      "title": "Decision accuracy in complex environments is often maximized by small group sizes",
+      "titleZh": null,
+      "authors": {
+        "items": [
+          {
+            "family": "Kao",
+            "given": "Albert B.",
+            "literal": null,
+            "orcid": null,
+            "affiliations": [
+              "Department of Ecology and Evolutionary Biology, Princeton University, Princeton, NJ 08544, USA"
+            ]
+          },
+          {
+            "family": "Couzin",
+            "given": "Iain D.",
+            "literal": null,
+            "orcid": null,
+            "affiliations": [
+              "Department of Ecology and Evolutionary Biology, Princeton University, Princeton, NJ 08544, USA"
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "publication": {
+        "venue": "Proceedings of the Royal Society B: Biological Sciences",
+        "kind": "journal-article",
+        "year": 2014,
+        "publisher": "The Royal Society",
+        "volume": "281",
+        "issue": "1784",
+        "pages": null,
+        "articleNumber": "20133305",
+        "publishedOnline": "2014-04-23",
+        "publishedPrint": "2014-06-07",
+        "posted": null,
+        "issn": [
+          "0962-8452",
+          "1471-2954"
+        ],
+        "isbn": [],
+        "venueShort": "Proc. R. Soc. B"
+      },
+      "identifiers": {
+        "doi": "10.1098/rspb.2013.3305",
+        "arxiv": null,
+        "arxivVersion": null
+      },
+      "research": {
+        "question": "当个体依赖的环境线索可靠性不同、错误又彼此相关时，哪种群体规模能使多数决策最准确？",
+        "keywords": [
+          "decision-making",
+          "collective behaviour",
+          "optimality",
+          "information correlation"
+        ]
+      },
+      "links": {
+        "original": "https://doi.org/10.1098/rspb.2013.3305",
+        "arxiv": null,
+        "data": [],
+        "code": [],
+        "supplement": [
+          {
+            "label": "Electronic supplementary material",
+            "url": "https://rspb.royalsocietypublishing.org/content/suppl/2014/04/17/rspb.2013.3305.DC1.html"
+          }
+        ]
+      },
+      "access": {
+        "original": "open",
+        "licenses": [
+          {
+            "url": "https://royalsociety.org/journals/ethics-policies/data-sharing-mining/",
+            "appliesTo": "tdm",
+            "startDate": "2014-06-07"
+          }
+        ],
+        "sourceIds": [
+          "article"
+        ]
+      },
+      "reading": "论文解读/kao2014decision.md",
+      "provenance": [
+        {
+          "id": "crossref",
+          "provider": "Crossref",
+          "url": "https://api.crossref.org/works/10.1098/rspb.2013.3305",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "title",
+            "authors",
+            "publication.venue",
+            "publication.publisher",
+            "publication.year",
+            "publication.volume",
+            "publication.issue",
+            "identifiers.doi",
+            "links.original",
+            "access.licenses"
+          ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://www.thekaolab.com/papers/Kao_ProcB_2014.pdf",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question",
+            "research.keywords",
+            "access.original",
+            "publication.publishedOnline"
+          ]
+        },
+        {
+          "id": "supplements",
+          "provider": "Supplementary material",
+          "url": "https://doi.org/10.1098/rspb.2013.3305",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "links.supplement"
+          ]
+        }
+      ],
+      "classification": {
+        "topics": [
+          "collective",
+          "cognition"
+        ],
+        "objects": [
+          "animal",
+          "human"
+        ],
+        "evidenceTypes": [
+          "theory",
+          "simulation"
+        ],
+        "documentType": "research",
+        "venueGroup": "other-journal",
+        "featured": true
       }
     },
     "p-6f787ecc91cce6": {
@@ -64908,7 +65800,8 @@
           "simulation"
         ],
         "documentType": "research",
-        "venueGroup": "nature-science"
+        "venueGroup": "nature-science",
+        "featured": true
       }
     },
     "p-ea2f6abf70cc49": {
@@ -67719,7 +68612,7 @@
         "articleNumber": null,
         "publishedOnline": "1999-03-08",
         "publishedPrint": null,
-        "posted": null,
+        "posted": "1997-12-23",
         "issn": [
           "0031-9007",
           "1079-7114"
@@ -67730,10 +68623,10 @@
       "identifiers": {
         "doi": "10.1103/PhysRevLett.82.2203",
         "arxiv": "adap-org/9712006",
-        "arxivVersion": null
+        "arxivVersion": 1
       },
       "research": {
-        "question": "策略资源与人群规模的关系如何决定竞争系统中的协调、效率和状态转变？",
+        "question": "少数者博弈中，个体可区分的历史状态数与参与者人数之比，如何影响市场波动和历史信息的可预测性？",
         "keywords": [
           "少数者博弈",
           "资源竞争",
@@ -67742,7 +68635,7 @@
       },
       "links": {
         "original": "https://doi.org/10.1103/PhysRevLett.82.2203",
-        "arxiv": "https://arxiv.org/abs/adap-org/9712006",
+        "arxiv": "https://arxiv.org/abs/adap-org/9712006v1",
         "data": [],
         "code": [],
         "supplement": []
@@ -67806,6 +68699,27 @@
           "fields": [
             "links.supplement"
           ]
+        },
+        {
+          "id": "article",
+          "provider": "Published article",
+          "url": "https://finance.martinsewell.com/stylized-facts/scaling/SavitManucaRiolo1999.pdf",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "research.question"
+          ]
+        },
+        {
+          "id": "arxiv-version",
+          "provider": "arXiv submission history",
+          "url": "https://arxiv.org/abs/adap-org/9712006v1",
+          "retrievedOn": "2026-12-25",
+          "fields": [
+            "identifiers.arxiv",
+            "identifiers.arxivVersion",
+            "publication.posted",
+            "links.arxiv"
+          ]
         }
       ],
       "classification": {
@@ -67820,7 +68734,8 @@
           "simulation"
         ],
         "documentType": "research",
-        "venueGroup": "leading-journal"
+        "venueGroup": "leading-journal",
+        "featured": true
       }
     },
     "p-d30bc0cd5ab913": {
@@ -75219,6 +76134,66 @@
     "高阶网络": {
       "zh": "高阶网络",
       "en": "higher-order networks"
+    },
+    "size effects": {
+      "zh": "规模效应",
+      "en": "size effects"
+    },
+    "multi-agent systems": {
+      "zh": "多智能体系统",
+      "en": "multi-agent systems"
+    },
+    "large language models": {
+      "zh": "大语言模型",
+      "en": "large language models"
+    },
+    "collective misalignment": {
+      "zh": "集体失调",
+      "en": "collective misalignment"
+    },
+    "social coordination": {
+      "zh": "社会协调",
+      "en": "social coordination"
+    },
+    "adaptation": {
+      "zh": "适应",
+      "en": "adaptation"
+    },
+    "agent AI": {
+      "zh": "AI 智能体",
+      "en": "agent AI"
+    },
+    "collective behaviour": {
+      "zh": "集体行为",
+      "en": "collective behavior"
+    },
+    "resource allocation": {
+      "zh": "资源分配",
+      "en": "resource allocation"
+    },
+    "Collective behavior": {
+      "zh": "集体行为",
+      "en": "collective behavior"
+    },
+    "Collective decisions": {
+      "zh": "集体决策",
+      "en": "collective decision making"
+    },
+    "Dynamic decisions": {
+      "zh": "动态决策",
+      "en": "dynamic decision making"
+    },
+    "decision-making": {
+      "zh": "决策",
+      "en": "decision-making"
+    },
+    "optimality": {
+      "zh": "最优性",
+      "en": "optimality"
+    },
+    "information correlation": {
+      "zh": "信息相关性",
+      "en": "information correlation"
     }
   }
 }
