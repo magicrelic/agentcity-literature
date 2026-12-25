@@ -571,7 +571,7 @@
               "properties": {
                 "featured": {
                   "type": "boolean",
-                  "description": "文献库的重点阅读标记。省略时不标记，不作为作者关键词或研究方向。"
+                  "description": "设为 true 后在关键词列首位显示“重点”，省略时取消标记。作者关键词单独保留。"
                 },
                 "topics": {
                   "type": "array",

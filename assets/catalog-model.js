@@ -18,13 +18,17 @@ export const publicationKinds = {
 export const comparePapers = (a,b) => b.publication.year-a.publication.year || a.citationKey.localeCompare(b.citationKey,'en');
 export const normalize = value => String(value).normalize('NFKC').replace(/[‐‑‒–—−]/g,'-').toLocaleLowerCase();
 
+// A library tag has no author-supplied wording.
+export const featuredKeyword = {id:'重点',zh:'重点',en:'Featured',originals:[]};
+
 export function keywordVocabulary(glossary) {
   const terms=new Map();
   for(const [original,{zh,en}] of Object.entries(glossary)) {
     if(!terms.has(zh))terms.set(zh,{id:zh,zh,en,originals:[]});
     terms.get(zh).originals.push(original);
   }
-  return [...terms.values()];
+  const sorted=[...terms.values()].sort((a,b)=>a.zh.localeCompare(b.zh,'zh-CN'));
+  return [featuredKeyword,...sorted];
 }
 
 export function resolveKeywordIds(glossary,selected) {
@@ -63,6 +67,7 @@ export function catalogView(source) {
   const papers = Object.entries(source.papers).sort(([,a],[,b])=>comparePapers(a,b)).map(([id,paper]) => {
     const classification = paper.classification;
     const keywordTerms=new Map();
+    if(classification.featured)keywordTerms.set(featuredKeyword.id,featuredKeyword);
     for(const original of paper.research.keywords) {
       const {zh,en}=source.keywordGlossary[original];
       if(!keywordTerms.has(zh))keywordTerms.set(zh,{id:zh,zh,en,originals:[]});
@@ -84,7 +89,7 @@ export function catalogView(source) {
     };
     view.termSearchText=normalize([view.title,paper.titleZh,view.question,...view.keywordAliases,
       ...view.topicTerms.flatMap(topic=>[topic.label,topic.labelEn]),...view.objectLabels,...view.evidenceLabels,view.documentTypeLabel].join(' '));
-    view.searchText=normalize([view.termSearchText,view.authors,view.citationKey,classification.featured?'重点 featured':'',
+    view.searchText=normalize([view.termSearchText,view.authors,view.citationKey,
       ...paper.authors.items.flatMap(a=>[a.given,a.family,a.literal]),view.journal,view.journalShort,view.year,
       view.venueGroupLabel,paper.identifiers.doi,paper.identifiers.arxiv].join(' '));
     return view;
@@ -104,8 +109,7 @@ export function filterPapers(papers, filters = {}, searchAliases = new Map()) {
   const matches=(key,items)=>!selected[key].length || selected[key].some(value=>items.includes(value));
   return papers.filter(p => {
     const c=p.classification;
-    return (!filters.featured || c.featured===true)
-      && matches('topic',c.topics) && matches('keyword',p.keywordAliases) && matches('journal',[p.journal])
+    return matches('topic',c.topics) && matches('keyword',p.keywordAliases) && matches('journal',[p.journal])
       && matches('venue',[c.venueGroup]) && (filters.yearFrom===undefined || Number(p.year)>=filters.yearFrom)
       && (filters.yearTo===undefined || Number(p.year)<=filters.yearTo) && matches('object',c.objects)
       && matches('evidence',c.evidenceTypes) && matches('type',[c.documentType])
