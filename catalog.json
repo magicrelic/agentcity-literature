@@ -148,7 +148,7 @@
     "p-31a6594b7a0d2b": {
       "citationKey": "demarzo2026ai",
       "title": "AI agents can coordinate via majority-following beyond human scale",
-      "titleZh": "人工智能体可通过跟随多数，在超越人类的群体规模上实现协调",
+      "titleZh": "跟随多数能让人工智能体在比人类更大的群体中实现协调",
       "authors": {
         "items": [
           {
@@ -257,7 +257,6 @@
             "publication.kind",
             "publication.year",
             "identifiers",
-            "research.question",
             "links.original",
             "links.arxiv",
             "reading"
@@ -482,7 +481,6 @@
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13505991.1/PMC13505991.1.pdf",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question",
             "research.keywords",
             "access.original"
           ]
@@ -653,7 +651,7 @@
           "url": "https://arxiv.org/pdf/2603.12129",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question"
+            "title"
           ]
         },
         {
@@ -827,7 +825,6 @@
             "publication.kind",
             "publication.year",
             "identifiers",
-            "research.question",
             "links.original",
             "links.arxiv",
             "reading"
@@ -884,7 +881,7 @@
     "p-fugener2021will": {
       "citationKey": "fugener2021will",
       "title": "Will Humans-in-the-Loop Become Borgs? Merits and Pitfalls of Working with AI",
-      "titleZh": "回路中的人会变成博格人吗？与人工智能协作的利与弊",
+      "titleZh": "人在回路中会变成博格人吗？与人工智能协作的利与弊",
       "authors": {
         "items": [
           {
@@ -1282,7 +1279,6 @@
           "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0228879&type=printable",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question",
             "access.original"
           ]
         },
@@ -1709,7 +1705,6 @@
           "url": "https://dspace.mit.edu/server/api/core/bitstreams/25c7c407-800e-47db-b0ef-5297e12b7276/content",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question",
             "research.keywords",
             "access.original"
           ]
@@ -1985,7 +1980,6 @@
           "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0186785&type=printable",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question",
             "access.original"
           ]
         },
@@ -2653,7 +2647,6 @@
             "publication.kind",
             "publication.year",
             "identifiers",
-            "research.question",
             "links.original",
             "links.arxiv",
             "reading",
@@ -2951,7 +2944,6 @@
           "url": "https://www.thekaolab.com/papers/Kao_ProcB_2014.pdf",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question",
             "research.keywords",
             "access.original",
             "publication.publishedOnline"
@@ -3304,7 +3296,6 @@
             "publication.kind",
             "publication.year",
             "identifiers",
-            "research.question",
             "links.original",
             "links.arxiv",
             "reading"
@@ -3798,7 +3789,7 @@
           "url": "https://www.nature.com/articles/nature03236",
           "retrievedOn": "2026-10-26",
           "fields": [
-            "research.question"
+            "title"
           ]
         },
         {
@@ -4041,7 +4032,6 @@
             "publication.kind",
             "publication.year",
             "identifiers",
-            "research.question",
             "links.original",
             "links.arxiv",
             "reading",
@@ -4079,7 +4069,7 @@
           "url": "https://finance.martinsewell.com/stylized-facts/scaling/SavitManucaRiolo1999.pdf",
           "retrievedOn": "2026-12-25",
           "fields": [
-            "research.question"
+            "title"
           ]
         },
         {

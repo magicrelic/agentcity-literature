@@ -1,7 +1,7 @@
 {
-  "version": "1725a5d7c39efafc3bc0511396e86f8e6d19bb4f97790d1cd885e3c2e832d67a",
-  "catalogVersion": "2691fd5d62db329f3356bd806ab214f8d00058ddd82bd46c39d0375a1aea61ed",
-  "tableVersion": "2df58e89ed43b2b6915fc5d5bbfa6c07f780fe07a6f61eeb2946a78aa5d5cf4c",
+  "version": "b5bfc6c01f0727847833c90bb013bbefcbc08fb49e80b6b68dc57818c412e4f5",
+  "catalogVersion": "49bf16b4d1d008aea2943561d8cd90a8f613ff684cc3189769117a59f380ffab",
+  "tableVersion": "4304c4094bfae132397d92c972c2d2696cdb0d64cf7238a2ef89cb375d267f39",
   "readingVersion": "b88aa810e1b54cd1eb0fec58eba068c7d03ecc25e4d89cfca50c2ca3a5ec123c",
   "papers": 24,
   "readings": 12,
@@ -84,9 +84,9 @@
     "assets/katex-LICENSE.txt": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
     "assets/katex.min.css": "d4ab5b8ee16989b070cdb0ea24bd6ad48fc8df1b787f280f29d3ae4f959f2c00",
     "assets/style.css": "84f75861c4df41e0d528c1ef9eabe928c858e4f551de677c4ad2fe26c1880af0",
-    "catalog.json": "2691fd5d62db329f3356bd806ab214f8d00058ddd82bd46c39d0375a1aea61ed",
+    "catalog.json": "49bf16b4d1d008aea2943561d8cd90a8f613ff684cc3189769117a59f380ffab",
     "catalog.schema.json": "8934960046e4e0057053f2781d2ec31a4825376208ad90b93cb79ecf6baa7cf7",
-    "index.html": "70dc9ec383eca81cdef141b409986b8f2eeb869da832dbd4eb6ad6f9ea763bfa",
+    "index.html": "00765fe195fb4312cf9af63db99c5ee3e0ba4e0a88e066508a1a2a17bf51bbb9",
     "readings/assets/centola2015spontaneous/fig-competing-name-distributions.png": "6039790718a76e9913594e5ee75d0f4185bbef5fd32deaab5a07e68c3ed4fa3a",
     "readings/assets/centola2015spontaneous/fig-convention-clusters.png": "f5c115a5a90d310472b86ee799fb858ba239982051f05cf85af68b9b48b059fa",
     "readings/assets/centola2015spontaneous/fig-long-term-consensus.png": "20c6e5e63078ee9cef6fb72796a50bb22a771a1e6dc462028598af1e20cea984",
@@ -157,6 +157,6 @@
     "readings/scholtes2014causality.html": "571ad7bea65ce8dce994f4a30243a822de985ced91d30aac466fa60e008932db",
     "readings/vicentepage2018dynamic.html": "d068fcaf0aafcf0049b80998e6136fbd19b0920c93e97d870a1db30ccd284b5d",
     "readings/zomer2026unraveling.html": "14f2e38f797e802129b3aaef1e185a136cdba000c1cea0a7d20d87d7a1acf1fe",
-    "table-index.json": "2df58e89ed43b2b6915fc5d5bbfa6c07f780fe07a6f61eeb2946a78aa5d5cf4c"
+    "table-index.json": "4304c4094bfae132397d92c972c2d2696cdb0d64cf7238a2ef89cb375d267f39"
   }
 }
