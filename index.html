@@ -4,19 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="复杂系统、群体行为与智能体研究的多维分类文献库。">
-  <title>城市复杂系统文献库</title>
+  <meta name="description" content="个体智能与集体动力学文献库，按核心关键词、关联关键词、研究方向、期刊和年份检索论文。">
+  <title>个体智能与集体动力学</title>
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <meta name="catalog-version" content="752cd69733720a7463c15344fef34ba61c384e0d91e3bf45f0ece6eb29a8dd19">
-  <meta name="table-version" content="e51d6e7d204f04f5081a6caa9da6f8bd156fe78436019c7257bd9bbb5673c456">
-  <meta name="reading-version" content="c8c0dc409884ee4802056df18a239fcdc478ffdbdb6de1ac5d3108ac439a7c26">
-  <link rel="stylesheet" href="assets/style.css?v=1f1698f8de45667270e36b3c864a9dfa810f71176a53c1564d70319396c8c9f2">
-  <script src="assets/app.js?v=1f1698f8de45667270e36b3c864a9dfa810f71176a53c1564d70319396c8c9f2" type="module"></script>
+  <meta name="catalog-version" content="2691fd5d62db329f3356bd806ab214f8d00058ddd82bd46c39d0375a1aea61ed">
+  <meta name="table-version" content="2df58e89ed43b2b6915fc5d5bbfa6c07f780fe07a6f61eeb2946a78aa5d5cf4c">
+  <meta name="reading-version" content="b88aa810e1b54cd1eb0fec58eba068c7d03ecc25e4d89cfca50c2ca3a5ec123c">
+  <link rel="stylesheet" href="assets/style.css?v=c7248caea1d2b67d8767284d26784398f0be58611bd3243278265a4034461732">
+  <script src="assets/app.js?v=c7248caea1d2b67d8767284d26784398f0be58611bd3243278265a4034461732" type="module"></script>
 </head>
 <body>
   <a class="skip-link" href="#papers">跳到论文表格</a>
   <main class="page-width">
-    <h1 class="sr-only">城市复杂系统文献库</h1>
+    <header class="library-heading">
+      <h1>个体智能与集体动力学<span>文献库</span></h1>
+      <a id="archive-link" href="https://magicrelic.github.io/agentcity-literature-archive/">旧版文献库 <span aria-hidden="true">↗</span></a>
+    </header>
     <div class="toolbar">
       <label class="search-box"><span class="sr-only">检索文献</span><input id="search" type="search" placeholder="搜索论文、作者、关键词或 DOI" autocomplete="off"><button id="clear-search" type="button" hidden aria-label="清空检索">清空</button></label>
       <p id="total-count" class="total-count"></p>
@@ -26,15 +29,15 @@
     <div id="papers" class="table-scroll" role="region" aria-label="文献表格" tabindex="0">
       <table class="paper-table">
         <caption class="sr-only">全部文献，按年份倒序、同年按英文引用键排序</caption>
-        <colgroup><col class="col-direction"><col class="col-keywords"><col class="col-question"><col class="col-journal"><col class="col-year"><col class="col-title"><col class="col-links"></colgroup>
+        <colgroup><col class="col-title"><col class="col-keywords"><col class="col-related"><col class="col-direction"><col class="col-journal"><col class="col-year"><col class="col-links"></colgroup>
         <thead>
-          <tr>
+          <tr class="column-headings">
+            <th scope="col">论文名称</th>
+            <th scope="col"><button class="column-filter" data-column="keyword" aria-haspopup="dialog" aria-expanded="false">核心关键词</button></th>
+            <th scope="col"><button class="column-filter" data-column="related" aria-haspopup="dialog" aria-expanded="false">关联关键词</button></th>
             <th scope="col"><button class="column-filter" data-column="topic" aria-haspopup="dialog" aria-expanded="false">研究方向</button></th>
-            <th scope="col"><button class="column-filter" data-column="keyword" aria-haspopup="dialog" aria-expanded="false">关键词</button></th>
-            <th scope="col">研究问题</th>
             <th scope="col"><button class="column-filter" data-column="journal" aria-haspopup="dialog" aria-expanded="false">期刊</button></th>
             <th scope="col"><button class="column-filter" data-column="year" aria-haspopup="dialog" aria-expanded="false">年份</button></th>
-            <th scope="col">论文名称</th>
             <th scope="col"><button class="column-filter" data-column="hasReading" aria-haspopup="dialog" aria-expanded="false">链接</button></th>
           </tr>
           <tr id="filter-summary" hidden><td colspan="7"><div class="filter-summary"><div id="active-filters"></div><button id="clear-filters" type="button">清除筛选</button></div></td></tr>
@@ -58,7 +61,7 @@
   <div id="backdrop" class="backdrop" hidden></div>
   <aside id="paper-card" class="paper-card" role="dialog" aria-labelledby="card-title" hidden>
     <div class="card-top"><span id="card-direction"></span><button id="close-card" type="button" aria-label="关闭论文详情">×</button></div>
-    <div class="card-scroll"><div id="card-metadata"><h2 id="card-title"></h2><p id="card-authors" class="card-authors"></p><p id="card-publication" class="card-publication"></p><section class="card-question"><h3>研究问题</h3><p id="card-question"></p></section></div><article id="card-reading" class="reading-body" hidden></article><p id="card-status" role="status" hidden></p><button id="retry-card" type="button" hidden>重试</button></div>
+    <div class="card-scroll"><div id="card-metadata"><h2 id="card-title"></h2><p id="card-authors" class="card-authors"></p><p id="card-publication" class="card-publication"></p><p id="card-title-zh"></p></div><details id="author-terms"><summary>作者关键词</summary><p></p></details><article id="card-reading" class="reading-body" hidden></article><p id="card-status" role="status" hidden></p><button id="retry-card" type="button" hidden>重试</button></div>
     <div class="card-footer"><div id="card-links" class="resource-links"></div><button id="copy-link" type="button">复制链接</button><span id="copy-status" class="sr-only" role="status"></span></div>
   </aside>
   <noscript><p class="page-width">请启用 JavaScript 以筛选文献和浏览论文详情。</p></noscript>

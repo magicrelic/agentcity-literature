@@ -18,17 +18,17 @@ export const publicationKinds = {
 export const comparePapers = (a,b) => b.publication.year-a.publication.year || a.citationKey.localeCompare(b.citationKey,'en');
 export const normalize = value => String(value).normalize('NFKC').replace(/[‐‑‒–—−]/g,'-').toLocaleLowerCase();
 
-// A library tag has no author-supplied wording.
-export const featuredKeyword = {id:'重点',zh:'重点',en:'Featured',originals:[]};
+export function readingLabel(paper) {
+  return paper.translation ? '全文译文' : '解读';
+}
 
 export function keywordVocabulary(glossary) {
   const terms=new Map();
-  for(const [original,{zh,en}] of Object.entries(glossary)) {
-    if(!terms.has(zh))terms.set(zh,{id:zh,zh,en,originals:[]});
+  for(const [original,{zh,en,group}] of Object.entries(glossary)) {
+    if(!terms.has(zh))terms.set(zh,{id:zh,zh,en,group,originals:[]});
     terms.get(zh).originals.push(original);
   }
-  const sorted=[...terms.values()].sort((a,b)=>a.zh.localeCompare(b.zh,'zh-CN'));
-  return [featuredKeyword,...sorted];
+  return [...terms.values()].sort((a,b)=>a.zh.localeCompare(b.zh,'zh-CN'));
 }
 
 export function resolveKeywordIds(glossary,selected) {
@@ -67,18 +67,22 @@ export function catalogView(source) {
   const papers = Object.entries(source.papers).sort(([,a],[,b])=>comparePapers(a,b)).map(([id,paper]) => {
     const classification = paper.classification;
     const keywordTerms=new Map();
-    if(classification.featured)keywordTerms.set(featuredKeyword.id,featuredKeyword);
-    for(const original of paper.research.keywords) {
-      const {zh,en}=source.keywordGlossary[original];
-      if(!keywordTerms.has(zh))keywordTerms.set(zh,{id:zh,zh,en,originals:[]});
-      keywordTerms.get(zh).originals.push(original);
+    for(const word of [...classification.terms,...paper.research.keywords]) {
+      const {zh,en,group}=source.keywordGlossary[word];
+      if(!keywordTerms.has(zh))keywordTerms.set(zh,{id:zh,zh,en,group,originals:[]});
     }
+    for(const original of paper.research.keywords) {
+      keywordTerms.get(source.keywordGlossary[original].zh).originals.push(original);
+    }
+    const terms=[...keywordTerms.values()];
+    const aliases=terms.map(t=>termsById.get(t.id));
+    const words=group=>aliases.filter(t=>t.group===group).flatMap(t=>[t.zh,t.en,...t.originals]);
     const view = { id, title:paper.title, authors:authorLabel(paper.authors), citationKey:paper.citationKey,
-      keywords:paper.research.keywords, question:paper.research.question,
-      keywordTerms:[...keywordTerms.values()],
-      keywordAliases:[...keywordTerms.keys()].flatMap(id=>{const term=termsById.get(id);return [term.zh,term.en,...term.originals];}),
+      titleZh:paper.titleZh, keywords:paper.research.keywords, keywordTerms:terms,
+      core:terms.filter(t=>t.group==='core'), related:terms.filter(t=>t.group==='related'),
+      coreAliases:words('core'), relatedAliases:words('related'),
       journal:paper.publication.venue, journalShort:paper.publication.venueShort, year:String(paper.publication.year),
-      original:paper.links.original, arxiv:arxivUrl(paper), reading:readingUrl(paper),
+      original:paper.links.original, arxiv:arxivUrl(paper), reading:readingUrl(paper),readingLabel:readingLabel(paper),
       metadata:paper, classification,
       topicLabels:classification.topics.map(id=>labels.topics[id]),
       topicTerms:classification.topics.map(id=>topicsById.get(id)),
@@ -87,7 +91,7 @@ export function catalogView(source) {
       venueGroupLabel:labels.venueGroups[classification.venueGroup] || '',
       documentTypeLabel:labels.documentTypes[classification.documentType],
     };
-    view.termSearchText=normalize([view.title,paper.titleZh,view.question,...view.keywordAliases,
+    view.termSearchText=normalize([view.title,paper.titleZh,...view.coreAliases,...view.relatedAliases,
       ...view.topicTerms.flatMap(topic=>[topic.label,topic.labelEn]),...view.objectLabels,...view.evidenceLabels,view.documentTypeLabel].join(' '));
     view.searchText=normalize([view.termSearchText,view.authors,view.citationKey,
       ...paper.authors.items.flatMap(a=>[a.given,a.family,a.literal]),view.journal,view.journalShort,view.year,
@@ -105,11 +109,11 @@ export function filterPapers(papers, filters = {}, searchAliases = new Map()) {
   const query=normalize(filters.q || '').trim();
   const translated=searchAliases.get(query);
   const alternatives=(translated||[query]).map(value=>normalize(value).split(/\s+/).filter(Boolean));
-  const selected=Object.fromEntries(['topic','keyword','journal','venue','object','evidence','type','publication','hasReading'].map(key=>[key,values(filters[key])]));
+  const selected=Object.fromEntries(['topic','keyword','related','journal','venue','object','evidence','type','publication','hasReading'].map(key=>[key,values(filters[key])]));
   const matches=(key,items)=>!selected[key].length || selected[key].some(value=>items.includes(value));
   return papers.filter(p => {
     const c=p.classification;
-    return matches('topic',c.topics) && matches('keyword',p.keywordAliases) && matches('journal',[p.journal])
+    return matches('topic',c.topics) && matches('keyword',p.coreAliases) && matches('related',p.relatedAliases) && matches('journal',[p.journal])
       && matches('venue',[c.venueGroup]) && (filters.yearFrom===undefined || Number(p.year)>=filters.yearFrom)
       && (filters.yearTo===undefined || Number(p.year)<=filters.yearTo) && matches('object',c.objects)
       && matches('evidence',c.evidenceTypes) && matches('type',[c.documentType])

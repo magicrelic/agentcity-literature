@@ -10,7 +10,7 @@
       "const": "https://magicrelic.github.io/agentcity-literature/catalog.schema.json"
     },
     "schemaVersion": {
-      "const": 5,
+      "const": 6,
       "description": "数据结构版本。"
     },
     "library": {
@@ -307,14 +307,9 @@
             },
             "research": {
               "type": "object",
-              "description": "文献分类与研究问题。方法、发现及局限的长文仍维护在单篇解读中。",
+              "description": "论文明确列出的作者关键词。",
               "additionalProperties": false,
               "properties": {
-                "question": {
-                  "type": "string",
-                  "description": "论文实际研究的问题。",
-                  "minLength": 1
-                },
                 "keywords": {
                   "type": "array",
                   "minItems": 0,
@@ -324,11 +319,10 @@
                     "minLength": 1,
                     "pattern": "^\\S(?:.*\\S)?$"
                   },
-                  "description": "优先照录作者关键词并记录来源；可保留既有简短检索词，不人工拼接、翻译或扩写。空数组表示尚无已登记词条。"
+                  "description": "作者关键词原词，按论文顺序和原文大小写录入，缺少时使用空数组。"
                 }
               },
               "required": [
-                "question",
                 "keywords"
               ]
             },
@@ -508,8 +502,8 @@
                 "string",
                 "null"
               ],
-              "description": "相对 catalog.json 所在目录的解读路径；暂无解读时为 null。",
-              "pattern": "^论文解读/[a-z][a-z0-9]+\\.md$"
+              "description": "公开阅读文件。新译文与旧版解读分开存放，未发布时为 null。",
+              "pattern": "^(论文解读|全文翻译)/[a-z][a-z0-9]+\\.md$"
             },
             "provenance": {
               "type": "array",
@@ -569,10 +563,6 @@
               "type": "object",
               "additionalProperties": false,
               "properties": {
-                "featured": {
-                  "type": "boolean",
-                  "description": "设为 true 后在关键词列首位显示“重点”，省略时取消标记。作者关键词单独保留。"
-                },
                 "topics": {
                   "type": "array",
                   "items": {
@@ -609,6 +599,16 @@
                   ],
                   "minLength": 1,
                   "description": "期刊三档分类 ID；预印本、会议、专著及章节为 null，不参与期刊分档。"
+                },
+                "terms": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "minItems": 1,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": "文献库检索词，按关键词表的分组显示。与作者原词分别维护。"
                 }
               },
               "required": [
@@ -616,7 +616,39 @@
                 "objects",
                 "evidenceTypes",
                 "documentType",
-                "venueGroup"
+                "venueGroup",
+                "terms"
+              ]
+            },
+            "translation": {
+              "type": "object",
+              "description": "公开全文译文的原文版本和许可依据。",
+              "additionalProperties": false,
+              "properties": {
+                "version": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                },
+                "license": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "licenseUrl": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                }
+              },
+              "required": [
+                "version",
+                "source",
+                "license",
+                "licenseUrl"
               ]
             }
           },
@@ -785,7 +817,7 @@
     },
     "keywordGlossary": {
       "type": "object",
-      "description": "按已登记原词索引的中文显示名和英文对照。译名不代表作者原词；原词仍完整保存在 research.keywords。",
+      "description": "作者原词和检索词的双语词表。core 为核心关键词，related 为关联关键词。",
       "minProperties": 1,
       "propertyNames": {
         "type": "string",
@@ -807,11 +839,18 @@
             "minLength": 1,
             "pattern": "^\\S(?:.*\\S)?$",
             "description": "英文术语对照，用于双语提示和检索。"
+          },
+          "group": {
+            "enum": [
+              "core",
+              "related"
+            ]
           }
         },
         "required": [
           "zh",
-          "en"
+          "en",
+          "group"
         ]
       }
     }
